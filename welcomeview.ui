@@ -45,7 +45,7 @@
       <number>40</number>
      </property>
      <item>
-      <widget class="QPushButton" name="pushButton">
+      <widget class="QPushButton" name="brDepartment">
        <property name="minimumSize">
         <size>
          <width>0</width>
@@ -58,7 +58,7 @@
       </widget>
      </item>
      <item>
-      <widget class="QPushButton" name="pushButton_2">
+      <widget class="QPushButton" name="btDoctor">
        <property name="minimumSize">
         <size>
          <width>0</width>
@@ -71,7 +71,7 @@
       </widget>
      </item>
      <item>
-      <widget class="QPushButton" name="pushButton_3">
+      <widget class="QPushButton" name="btPatient">
        <property name="minimumSize">
         <size>
          <width>0</width>

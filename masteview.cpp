@@ -31,6 +31,10 @@ void MasteView::goWelcomeView()
     qDebug() << "goWelcomeView";
     welcomeView = new WelcomeView(this);
     pushWidgetToStackView(welcomeView);
+
+    connect(welcomeView, SIGNAL(goDepartmentView()), this, SLOT(goDepartmentView()));
+    connect(welcomeView, SIGNAL(goDoctorView()), this, SLOT(goDoctorView()));
+    connect(welcomeView, SIGNAL(goPatientView()), this, SLOT(goPatientView()));
 }
 
 void MasteView::goDoctorView()
@@ -52,6 +56,8 @@ void MasteView::goPatientEditView()
     qDebug() << "goPatientEditView";
     patientEditView = new PatientEditView(this);
     pushWidgetToStackView(patientEditView);
+
+
 }
 
 void MasteView::goPatientView()
@@ -59,6 +65,8 @@ void MasteView::goPatientView()
     qDebug() << "goPatientView";
     patientView = new PatientView(this);
     pushWidgetToStackView(patientView);
+
+    connect(patientView, SIGNAL(goPatientEditView()), this, SLOT(goPatientEditView()));
 }
 
 void MasteView::goPreviousView()
@@ -81,3 +89,9 @@ void MasteView::pushWidgetToStackView(QWidget *widget)
     ui->stackedWidget->setCurrentIndex(count-1);
     ui->labelTital->setText(widget->windowTitle());
 }
+
+void MasteView::on_btBack_clicked()
+{
+    goPreviousView();
+}
+
