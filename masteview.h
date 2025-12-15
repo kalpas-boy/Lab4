@@ -1,5 +1,11 @@
 #ifndef MASTEVIEW_H
 #define MASTEVIEW_H
+#include "loginview.h"
+#include "doctorview.h"
+#include "departmentview.h"
+#include "patienteditview.h"
+#include "patientview.h"
+#include "welcomeview.h"
 
 #include <QWidget>
 
@@ -24,9 +30,19 @@ public slots:
     void goDepartmentView();
     void goPatientEditView();
     void goPatientView();
-    void goPre
+    void goPreviousView();
 
 private:
+    void pushWidgetToStackView(QWidget *widget);
+
     Ui::MasteView *ui;
+
+    LoginView *loginView;
+    DoctorView *doctorView;
+    DepartmentView *departmentView;
+    PatientEditView *patientEditView;
+    PatientView *patientView;
+    WelcomeView *welcomeView;
+
 };
 #endif // MASTEVIEW_H

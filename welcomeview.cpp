@@ -1,5 +1,6 @@
 #include "welcomeview.h"
 #include "ui_welcomeview.h"
+#include <QDebug>
 
 WelcomeView::WelcomeView(QWidget *parent)
     : QWidget(parent)
