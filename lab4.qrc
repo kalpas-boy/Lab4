@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/back.png</file>
+        <file>img/loginout.png</file>
+        <file>img/Login.png</file>
+    </qresource>
+</RCC>
