@@ -1,6 +1,7 @@
 #include "masteview.h"
 #include "ui_masteview.h"
 #include <QDebug>
+#include "idatabase.h"
 
 MasteView::MasteView(QWidget *parent)
     : QWidget(parent)
@@ -11,6 +12,8 @@ MasteView::MasteView(QWidget *parent)
     this->setWindowFlag(Qt::FramelessWindowHint);
 
     goLoginView();
+
+    IDatabase::getInstance();
 }
 
 MasteView::~MasteView()
