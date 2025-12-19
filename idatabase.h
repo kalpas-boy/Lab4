@@ -36,6 +36,7 @@ public:
     QItemSelectionModel *thePatientSelection; //选择模型
 
     bool initPatientModel();
+    int addNewPatient();
     bool searchPatient(QString filter);
     bool deleteCurrentPatient();
     bool submitPatientEdit();

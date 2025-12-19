@@ -25,6 +25,13 @@ bool IDatabase::initPatientModel()
     return true;
 }
 
+int IDatabase::addNewPatient()
+{
+    patientTabModel->insertRow(patientTabModel->rowCount(),QModelIndex());//在末尾添加
+    QModelIndex curIndex = patientTabModel->index(patientTabModel->rowCount()-1,1);
+    return curIndex.row();
+}
+
 bool IDatabase::searchPatient(QString filter)
 {
     patientTabModel->setFilter(filter);
